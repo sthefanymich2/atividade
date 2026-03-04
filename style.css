@@ -1,0 +1,47 @@
+/* Configurações Globais */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f2b780;
+    color: #000000;
+}
+
+/* Cabeçalho */
+header {
+    background-color: #450003;
+    color: white;
+    padding: 2rem text-align: center;
+    text-align: center;
+}
+
+/* Container Principal */
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgb(255, 243, 202);
+    box-shadow: 0 4px 8px rgb(98, 4, 4);
+    border-radius: 8px;
+}
+
+/* Tipografia */
+h2 {
+    color: #480101;
+    border-bottom: 2px solid #bc5902;
+    padding-bottom: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+    margin-top: 40px;
+    padding-bottom: 20px;
+}
